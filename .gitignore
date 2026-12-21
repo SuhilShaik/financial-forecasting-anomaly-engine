@@ -1,0 +1,13 @@
+### File 2: `.gitignore`
+```text
+.env
+.env.local
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.csv
+*.xlsx
+.DS_Store
